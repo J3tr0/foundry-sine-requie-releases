@@ -32,7 +32,7 @@ Ogni versione resta disponibile in una release con tag immutabile (`sr-<sistema>
 
 ## Aggiornamento
 
-Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il sistema (oppure «Update All»): aggiornando solo il sistema, Foundry non aggiorna da solo il modulo richiesto e il mondo non si avvia finché il modulo non è alla versione richiesta. Dopo una nuova pubblicazione l'aggiornamento può comparire con un paio di minuti di ritardo.
+Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il sistema (oppure «Update All»): aggiornando solo il sistema, Foundry non aggiorna da solo il modulo richiesto, che resterebbe a una versione inferiore a quella che il sistema richiede. Dopo una nuova pubblicazione l'aggiornamento può comparire con un paio di minuti di ritardo.
 
 ## Ripristino di una versione precedente
 
