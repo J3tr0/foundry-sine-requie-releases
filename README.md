@@ -30,6 +30,10 @@ Ogni versione resta disponibile in una release con tag immutabile (`sr-<sistema>
 2. Conferma l'installazione del modulo richiesto *Sine Requie Anno XIII — Tarocchi*.
 3. Prima di aggiornare un mondo esistente, fai un backup della cartella dei dati.
 
+## Aggiornamento
+
+Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il sistema (oppure «Update All»): aggiornando solo il sistema, Foundry non aggiorna da solo il modulo richiesto e il mondo non si avvia finché il modulo non è alla versione richiesta. Dopo una nuova pubblicazione l'aggiornamento può comparire con un paio di minuti di ritardo.
+
 ## Ripristino di una versione precedente
 
 Scarica lo ZIP della versione voluta dalla sua release versionata, verifica l'impronta con `SHA256SUMS.txt` e installalo manualmente al posto della versione attuale (prima il modulo, poi il sistema), con Foundry chiuso e un backup dei dati.
