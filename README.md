@@ -2,7 +2,7 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: nessuna versione pubblicata.** Le prime versioni sono in prova (beta). Questa pagina verrà aggiornata dopo la verifica indipendente.
+> **Stato: beta pubblica disponibile (pre-release).** Versione attuale del canale beta: sistema **0.1.0-beta.16** e modulo **0.1.0-beta.4** ([release `sr-0.1.0-beta.16_tarocchi-0.1.0-beta.4`](https://github.com/J3tr0/foundry-sine-requie-releases/releases/tag/sr-0.1.0-beta.16_tarocchi-0.1.0-beta.4)). È una versione di prova, non funzionalmente conclusa: leggi i limiti nelle note della release. Il canale stabile non ha ancora versioni.
 
 ## Pacchetti
 
@@ -20,7 +20,7 @@ Il sistema richiede il modulo: Foundry lo installa dal manifest indicato nel sis
 | Beta (prove) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/beta/system.json` | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/beta/module.json` |
 | Stabile | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json` |
 
-Gli URL funzionano solo dopo la pubblicazione della prima versione del canale. Un pacchetto installato dal canale beta riceve gli aggiornamenti beta; uno installato dal canale stabile non li vede.
+Gli URL del canale beta sono attivi. Quelli del canale stabile funzioneranno solo dopo la prima versione stabile. Un pacchetto installato dal canale beta riceve gli aggiornamenti beta; uno installato dal canale stabile non li vede.
 
 Ogni versione resta disponibile in una release con tag immutabile (`sr-<sistema>_tarocchi-<modulo>`), con i due ZIP, i manifest e `SHA256SUMS.txt`.
 
@@ -42,4 +42,4 @@ Scarica lo ZIP della versione voluta dalla sua release versionata, verifica l'im
 
 Progetto amatoriale **non ufficiale**, senza affiliazione con gli autori o gli editori di *Sine Requie Anno XIII*. Il nome del gioco, l'ambientazione e i testi del manuale appartengono ai rispettivi titolari; i pacchetti richiedono il manuale per giocare e ne riportano solo riferimenti di pagina e sintesi funzionali alle regole.
 
-Le illustrazioni dei pacchetti sono state prodotte nell'ambito di questo progetto; la documentazione della loro provenienza è in corso di completamento. Le condizioni d'uso e di distribuzione dei contenuti sono ancora da definire: finché non è indicata una licenza, non è concesso alcun permesso di riuso.
+Le illustrazioni dei pacchetti sono state prodotte nell'ambito di questo progetto e la loro distribuzione in questi pacchetti è autorizzata dal titolare del progetto. I font sono distribuiti con le rispettive licenze (SIL OFL 1.1, Apache 2.0), incluse accanto ai file. Per il resto non è indicata alcuna licenza: non è concesso alcun permesso di riuso al di fuori dell'uso dei pacchetti in Foundry VTT.
