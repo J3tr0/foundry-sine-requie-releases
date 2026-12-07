@@ -40,7 +40,7 @@ Scarica lo ZIP della versione voluta dalla sua release versionata, verifica l'im
 
 ## Limiti noti
 
-Le carte e i messaggi riservati sono nascosti nelle finestre del gioco, ma restano leggibili dalla console del browser. Il malus delle ferite non viene sottratto da solo alle soglie. Stordimento, distanze e contatto, guarigione e registri di sopravvivenza non sono automatizzati.
+Le carte e i messaggi riservati sono nascosti nelle finestre del gioco, ma restano leggibili dalla console del browser. Il malus delle ferite è proposto in attacco, difesa e richieste di prova, non nelle prove rapide del giocatore né nei Maggiori. Stordimento, distanze e contatto, guarigione e registri di sopravvivenza non sono automatizzati.
 
 ## Attribuzioni
 
