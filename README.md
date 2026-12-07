@@ -2,13 +2,13 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: beta pubblica disponibile (pre-release).** Versione attuale del canale beta: sistema **0.1.0-beta.16** e modulo **0.1.0-beta.4** ([release `sr-0.1.0-beta.16_tarocchi-0.1.0-beta.4`](https://github.com/J3tr0/foundry-sine-requie-releases/releases/tag/sr-0.1.0-beta.16_tarocchi-0.1.0-beta.4)). È una versione di prova, non funzionalmente conclusa: leggi i limiti nelle note della release. Il canale stabile non ha ancora versioni.
+> **Stato: beta pubblica (pre-release), non funzionalmente conclusa.** La versione corrente è quella dei manifest del canale beta e dell'[elenco delle release](https://github.com/J3tr0/foundry-sine-requie-releases/releases); le note di ogni release riportano novità e limiti. Il canale stabile non ha ancora versioni.
 
 ## Pacchetti
 
 | Pacchetto | Tipo | Contenuto |
 |---|---|---|
-| `sine-requie` | Sistema | Schede, prove, danno assistito, creazione del personaggio, compendi |
+| `sine-requie` | Sistema | Schede e creazione del personaggio, prove e richieste, combattimento e danno assistito, avventure e sessioni, compendi |
 | `sine-requie-tarocchi` | Modulo (richiesto dal sistema) | Motore e illustrazioni del mazzo di tarocchi |
 
 Il sistema richiede il modulo: Foundry lo installa dal manifest indicato nel sistema.
@@ -37,6 +37,10 @@ Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il si
 ## Ripristino di una versione precedente
 
 Scarica lo ZIP della versione voluta dalla sua release versionata, verifica l'impronta con `SHA256SUMS.txt` e installalo manualmente al posto della versione attuale (prima il modulo, poi il sistema), con Foundry chiuso e un backup dei dati.
+
+## Limiti noti
+
+Le carte e i messaggi riservati sono nascosti nelle finestre del gioco, ma restano leggibili dalla console del browser. Il malus delle ferite non viene sottratto da solo alle soglie. Stordimento, distanze e contatto, guarigione e registri di sopravvivenza non sono automatizzati.
 
 ## Attribuzioni
 
