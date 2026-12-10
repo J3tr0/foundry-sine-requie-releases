@@ -2,13 +2,13 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: beta pubblica (pre-release), non funzionalmente conclusa.** La versione corrente è quella dei manifest del canale beta e dell'[elenco delle release](https://github.com/J3tr0/foundry-sine-requie-releases/releases); le note di ogni release riportano novità e limiti. Il canale stabile non ha ancora versioni.
+> **Stato: versione stabile 0.1.0** (10/12/2026), provata su Foundry VTT 14.370 (minimo 14.366). Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
 
 ## Pacchetti
 
 | Pacchetto | Tipo | Contenuto |
 |---|---|---|
-| `sine-requie` | Sistema | Schede e creazione del personaggio, prove e richieste, combattimento e danno assistito, avventure e sessioni, compendi |
+| `sine-requie` | Sistema | Schede, prove, danno assistito, creazione del personaggio, compendi |
 | `sine-requie-tarocchi` | Modulo (richiesto dal sistema) | Motore e illustrazioni del mazzo di tarocchi |
 
 Il sistema richiede il modulo: Foundry lo installa dal manifest indicato nel sistema.
@@ -20,27 +20,27 @@ Il sistema richiede il modulo: Foundry lo installa dal manifest indicato nel sis
 | Beta (prove) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/beta/system.json` | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/beta/module.json` |
 | Stabile | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json` |
 
-Gli URL del canale beta sono attivi. Quelli del canale stabile funzioneranno solo dopo la prima versione stabile. Un pacchetto installato dal canale beta riceve gli aggiornamenti beta; uno installato dal canale stabile non li vede.
+Un pacchetto installato dal canale beta riceve gli aggiornamenti beta; uno installato dal canale stabile non li vede.
 
 Ogni versione resta disponibile in una release con tag immutabile (`sr-<sistema>_tarocchi-<modulo>`), con i due ZIP, i manifest e `SHA256SUMS.txt`.
 
 ## Installazione
 
-1. In Foundry VTT 14: *Sistemi di gioco → Installa sistema*, incolla l'URL del manifest del sistema del canale scelto.
-2. Conferma l'installazione del modulo richiesto *Sine Requie Anno XIII — Tarocchi*.
+Per giocare usa il canale **stabile**.
+
+1. In Foundry VTT 14, *Add-on Modules → Install Module*: incolla l'URL del manifest del modulo e premi *Install*.
+2. *Game Systems → Install System*: incolla l'URL del manifest del sistema e premi *Install*.
 3. Prima di aggiornare un mondo esistente, fai un backup della cartella dei dati.
 
 ## Aggiornamento
 
 Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il sistema (oppure «Update All»): aggiornando solo il sistema, Foundry non aggiorna da solo il modulo richiesto, che resterebbe a una versione inferiore a quella che il sistema richiede. Dopo una nuova pubblicazione l'aggiornamento può comparire con un paio di minuti di ritardo.
 
+**Dal canale beta alla stabile:** l'aggiornamento automatico non cambia canale. Con un backup fatto, ripeti l'installazione qui sopra con gli URL stabili, sopra la versione già presente.
+
 ## Ripristino di una versione precedente
 
 Scarica lo ZIP della versione voluta dalla sua release versionata, verifica l'impronta con `SHA256SUMS.txt` e installalo manualmente al posto della versione attuale (prima il modulo, poi il sistema), con Foundry chiuso e un backup dei dati.
-
-## Limiti noti
-
-Le carte e i messaggi riservati sono nascosti nelle finestre del gioco, ma restano leggibili dalla console del browser. Il malus delle ferite è proposto in attacco, difesa e richieste di prova, non nelle prove rapide del giocatore né nei Maggiori. Stordimento, distanze e contatto, guarigione e registri di sopravvivenza non sono automatizzati.
 
 ## Attribuzioni
 
