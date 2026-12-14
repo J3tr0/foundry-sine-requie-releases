@@ -2,7 +2,7 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: versione stabile 0.1.3** (13/12/2026). Sistema 0.1.3 con modulo Tarocchi 0.1.0, provata su Foundry VTT 14.370 (minimo 14.366). La scheda ora offre le prove di Orrore e Terrore. Puoi creare una pedina personale e il Cartomante può nascondere l'identità degli avversari. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
+> **Stato: versione stabile 0.1.5** (14/12/2026). Sistema 0.1.5 con modulo Tarocchi 0.1.0, provata su Foundry VTT 14.370 (minimo 14.366). Al tavolo: targhette dei token, pannello al passaggio, simboli di stato e «Stordito». Sulla scheda: condizioni confermate dal Cartomante. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
 
 ## Pacchetti
 
@@ -36,7 +36,7 @@ Per giocare usa il canale **stabile**.
 
 Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il sistema (oppure «Update All»): aggiornando solo il sistema, Foundry non aggiorna da solo il modulo richiesto, che resterebbe a una versione inferiore a quella che il sistema richiede. Dopo una nuova pubblicazione l'aggiornamento può comparire con un paio di minuti di ritardo.
 
-**Aggiornamento dalla 0.1.2**. Fai un backup e premi *Update* sul sistema. Tarocchi resta alla 0.1.0. Il Cartomante entri una volta nel mondo per preparare la cartella delle pedine.
+**Aggiornamento dalla 0.1.3.** Fai un backup e premi *Update* sul sistema: si passa direttamente alla 0.1.5, la 0.1.4 non è stata pubblicata da sola. Tarocchi resta alla 0.1.0.
 
 **Dal canale beta alla stabile:** l'aggiornamento automatico non cambia canale. Con un backup fatto, ripeti l'installazione qui sopra con gli URL stabili, sopra la versione già presente.
 
