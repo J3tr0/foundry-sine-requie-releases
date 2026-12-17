@@ -2,7 +2,7 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: versione stabile 0.1.5** (14/12/2026). Sistema 0.1.5 con modulo Tarocchi 0.1.0, provata su Foundry VTT 14.370 (minimo 14.366). Al tavolo: targhette dei token, pannello al passaggio, simboli di stato e «Stordito». Sulla scheda: condizioni confermate dal Cartomante. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
+> **Stato: versione stabile 0.1.6** (17/12/2026). Sistema 0.1.6 con modulo Tarocchi 0.1.0, provata su Foundry VTT 14.370 (minimo 14.366). Novità: scheda rapida del Cartomante, per gestire più personaggi affiancati. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
 
 ## Pacchetti
 
