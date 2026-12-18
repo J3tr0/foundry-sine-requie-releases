@@ -2,7 +2,7 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: versione stabile 0.1.7** (18/12/2026). Sistema 0.1.7 con modulo Tarocchi 0.1.0, provata su Foundry VTT 14.370 (minimo 14.366). Novità: tutte le 109 armi illustrate, pedine illustrate opzionali, regola di pagina 82 per i PNG, Danno assistito più sicuro. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
+> **Stato: versione stabile 0.1.8** (18/12/2026). Sistema 0.1.8 con modulo Tarocchi 0.1.0, provata su Foundry VTT 14.370 (minimo 14.366). Novità: avventura «Per la vita di un amico» pronta da importare dal compendio Avventure (personaggi, PNG, oggetti illustrati, mappe e diari per giocatori e Cartomante), importazione che non sovrascrive i documenti già presenti. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
 
 ## Pacchetti
 
