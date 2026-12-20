@@ -2,7 +2,7 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: versione stabile 0.1.10** (19/12/2026). Sistema 0.1.10 con modulo Tarocchi 0.1.1 (invariato), provata su Foundry VTT 14.370 (minimo 14.366). Novità: Risveglio dei Morti dalla scheda, identità apparente e rivelazione, doppia pedina Vivente/Morto, Interpretazione dei PNG per il Cartomante e scene narrative di «Per la vita di un amico». Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
+> **Stato: versione stabile 0.1.11** (20/12/2026). Sistema 0.1.11 con modulo Tarocchi 0.1.1 (invariato), provata su Foundry VTT 14.370 (minimo 14.366). Novità: creazione dei PNG per il Cartomante (manuale o generata, scelte protette, nomi suggeriti per ambientazione, dotazione con conferma) e riepilogo del Risveglio con pedine previste, trasferite e non passate. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
 
 ## Pacchetti
 
