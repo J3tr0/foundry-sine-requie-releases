@@ -2,7 +2,7 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Stato: versione stabile 0.1.12** (21/12/2026). Sistema 0.1.12 con modulo Tarocchi 0.1.1 (invariato), provata su Foundry VTT 14.370 (minimo 14.366). Novità: repertori dei nomi ampliati, origini dei soprannomi sovietici, cartella di destinazione e gruppi di PNG (da 1 a 12) con recupero delle creazioni parziali, nomi nel riepilogo del Risveglio. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
+> **Stato: versione stabile 0.1.13** (21/12/2026). Sistema 0.1.13 con modulo Tarocchi 0.1.1 (invariato), provata su Foundry VTT 14.370 (minimo 14.366). Novità: compendi illustrati (335 immagini e otto intestazioni), miniature delle Armi senza fondo beige, rifiniture di «Per la vita di un amico», concordanze del wizard PNG. Il canale beta resta separato, per le prove. Le note di ogni [release](https://github.com/J3tr0/foundry-sine-requie-releases/releases) riportano novità e limiti.
 
 ## Pacchetti
 
@@ -23,6 +23,32 @@ Il sistema richiede il modulo: Foundry lo installa dal manifest indicato nel sis
 Un pacchetto installato dal canale beta riceve gli aggiornamenti beta; uno installato dal canale stabile non li vede.
 
 Ogni release ha un tag immutabile (`sr-<sistema>_tarocchi-<modulo>`), con i due ZIP, i manifest e `SHA256SUMS.txt`. Restano pubblicate le versioni stabili e l'ultima beta; le beta precedenti sono state rimosse il 10/12/2026.
+
+## Quickstart facoltativo · «Per la vita di un amico · mondo pronto»
+
+**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.1.0) che crea con un solo passaggio un **mondo nuovo** già pronto: ambientazione Terre Perdute, l'avventura introduttiva «Per la vita di un amico» già importata (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Chi gioca normalmente non ne ha bisogno e il sistema funziona uguale senza.
+
+**Dipendenze.** Richiede il sistema Sine Requie (0.1.12 o successivo, consigliata la 0.1.13) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
+
+**Come installarlo.** Ha un proprio manifest, distinto da quello dei Tarocchi:
+
+| Elemento | URL |
+|---|---|
+| Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
+| Pacchetto (0.1.0) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.1.0/sine-requie-quickstart-amico-0.1.0.zip` |
+
+In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manifest del Quickstart e premi *Install* (installa prima sistema e Tarocchi dai loro manifest, se non ci sono già).
+
+**Come creare il mondo pronto.** *Game Worlds → Create World*: scegli l'avventura «Per la vita di un amico (mondo pronto)» e il sistema Sine Requie, dai un titolo al mondo e crealo. Al primo ingresso del Cartomante il mondo si completa da solo (una volta sola).
+
+**Mondo ordinario e mondo Quickstart.** Un mondo creato nel modo normale non cambia: attivare il Quickstart in un mondo esistente non crea diari, non sceglie l'ambientazione e non importa nulla. Solo il mondo creato dal Setup con il Quickstart riceve l'avventura e i due diari.
+
+**Benvenuto e Regia.** Ogni giocatore vede il diario «Benvenuto» **una sola volta**, all'ingresso (anche se si collega prima del Cartomante e anche dopo una reimportazione dell'avventura), poi lo ritrova nel Diario. Il diario «Regia» è **riservato al Cartomante** e contiene le prime istruzioni.
+
+**Personaggi e scene.** I quattro personaggi giocanti ci sono già, ma **l'assegnazione ai giocatori è manuale** (Permessi → Proprietario): nessun personaggio è assegnato da solo e nessuna scena è attivata da sola.
+
+**Modulo obbligatorio nel mondo Quickstart.** Foundry rende **obbligatorio** il modulo nei mondi creati con il Quickstart: la casella in *Gestione moduli* resta bloccata. È un comportamento nativo di Foundry. I diari e i documenti del mondo restano ordinari e modificabili; nessun dato viene sovrascritto.
+
 
 ## Installazione
 
