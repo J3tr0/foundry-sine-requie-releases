@@ -2,7 +2,7 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Versione stabile 0.1.15** · Foundry VTT 14 (minimo 14.366). Sistema 0.1.15, Tarocchi 0.1.2 invariato e Quickstart 0.1.2: preparazione di un mondo anche ordinario, Test di Paura, tempo della storia del Cartomante e identità sovietica per PG e PNG.
+> **Versione stabile 0.1.16** · Foundry VTT 14 (minimo 14.366). Sistema 0.1.16 e Tarocchi 0.1.2 invariato: la nuova avventura «Un compito semplicissimo» (ambientazione Soviet), con quattro personaggi pregenerati, mappe con muri, porte e visione individuale, torce direzionali e strumenti di regia. Quickstart «Un compito semplicissimo» 0.1.0 e «Per la vita di un amico» 0.1.3, facoltativi.
 
 ## Pacchetti
 
@@ -26,16 +26,16 @@ Ogni release ha un tag immutabile (`sr-<sistema>_tarocchi-<modulo>`), con i due 
 
 ## Quickstart facoltativo · «Per la vita di un amico (mondo pronto)»
 
-**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.1.2) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Chi gioca normalmente non ne ha bisogno e il sistema funziona uguale senza.
+**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.1.3) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Chi gioca normalmente non ne ha bisogno e il sistema funziona uguale senza.
 
-**Dipendenze.** Richiede il sistema Sine Requie (0.1.12 o successivo, consigliata la 0.1.15) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
+**Dipendenze.** Richiede il sistema Sine Requie (0.1.12 o successivo, consigliata la 0.1.16) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
 
 **Come installarlo.** Ha un proprio manifest, distinto da quello dei Tarocchi:
 
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
-| Pacchetto (0.1.2) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.1.2/sine-requie-quickstart-amico-0.1.2.zip` |
+| Pacchetto (0.1.3) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.1.3/sine-requie-quickstart-amico-0.1.3.zip` |
 
 In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manifest del Quickstart e premi *Install* (installa prima sistema e Tarocchi dai loro manifest, se non ci sono già).
 
@@ -52,6 +52,17 @@ In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manife
 
 **Modulo obbligatorio solo nel mondo creato dal Setup.** Foundry rende obbligatorio il modulo nei mondi creati dal Setup con il Quickstart: la casella in *Gestione moduli* resta bloccata. Nei mondi preparati attivando il modulo resta facoltativo: disattivandolo i documenti importati restano nel mondo.
 
+
+## Quickstart facoltativo · «Un compito semplicissimo»
+
+Modulo **separato e facoltativo** (`sine-requie-quickstart-compito` 0.1.0) che prepara un mondo nuovo in ambientazione Soviet con l’avventura «Un compito semplicissimo»: quattro personaggi pregenerati, diari per giocatori e Cartomante e scene. Richiede il sistema 0.1.16 e il modulo Tarocchi.
+
+| Elemento | URL |
+|---|---|
+| Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
+| Pacchetto (0.1.0) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito-0.1.0/sine-requie-quickstart-compito-0.1.0.zip` |
+
+Si installa e si prepara come il Quickstart precedente: dal Setup alla creazione del mondo, oppure attivando il modulo in un mondo Sine Requie nuovo. Se sono attivi entrambi i Quickstart, una sola domanda fa scegliere l’avventura. I personaggi non sono assegnati ai giocatori e nessuna scena viene attivata da sola.
 
 ## Installazione
 
