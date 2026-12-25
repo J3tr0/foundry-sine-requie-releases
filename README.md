@@ -1,24 +1,17 @@
 # Sine Requie Anno XIII per Foundry VTT · distribuzioni
 
-## Installazione stabile · Foundry VTT 14.366 o successivo
+Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-Installa **Tarocchi** e **Sine Requie Anno XIII**. Se vuoi un mondo già preparato, scegli anche il Quickstart dell’avventura. Per copiare un URL fai clic destro sul collegamento e scegli **Copia indirizzo link**. Incollalo nel campo *Manifest URL*.
+> **Versione stabile 0.1.17** · Foundry VTT 14 (minimo 14.366). Sistema 0.1.17 e Tarocchi 0.1.2 invariato: semplificazione del gioco al tavolo (colpo risolto in chat, Galleria PG, Ferite riorganizzate, temi coerenti, nessun doppio invio). Quickstart «Per la vita di un amico» 0.1.4 e «Un compito semplicissimo» 0.1.1, facoltativi.
 
-| Pacchetto | Versione | Tipo | Manifest |
-|---|---|---|---|
-| Tarocchi | 0.1.2 | Modulo richiesto | [module.json](https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json) |
-| Sine Requie Anno XIII | 0.1.16 | Sistema | [system.json](https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json) |
-| Per la vita di un amico · Terre Perdute | 0.1.3 | Quickstart facoltativo | [quickstart-amico.json](https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json) |
-| Un compito semplicissimo · Soviet | 0.1.0 | Quickstart facoltativo | [quickstart-compito.json](https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json) |
+## Pacchetti
 
-## Come iniziare su The Forge con Game Manager attivo
+| Pacchetto | Tipo | Contenuto |
+|---|---|---|
+| `sine-requie` | Sistema | Schede, prove, danno assistito, creazione del personaggio, compendi |
+| `sine-requie-tarocchi` | Modulo (richiesto dal sistema) | Motore e illustrazioni del mazzo di tarocchi |
 
-1. Installa i pacchetti dalla tabella e crea un mondo vuoto con il sistema **Sine Requie Anno XIII**. Puoi scegliere l’avventura dopo essere entrato.
-2. Entra come Cartomante. In **Gestione moduli** attiva Tarocchi e il Quickstart scelto, salva e accetta la ricarica.
-3. Conferma la preparazione del mondo. Se entrambi i Quickstart sono attivi, scegli una sola avventura. Per *Un compito semplicissimo* conferma il passaggio a **Soviet** se richiesto.
-4. Apri **Regia** nei diari, assegna a ciascun giocatore il permesso **Proprietario** sul suo personaggio e attiva la scena quando sei pronto.
-
-Se hai chiuso la domanda, cerca **Prepara il mondo** nelle impostazioni del Quickstart. In un mondo già popolato usa il compendio **Avventure** per importare l’avventura.
+Il sistema richiede il modulo: Foundry lo installa dal manifest indicato nel sistema.
 
 ## Canali e URL dei manifest
 
@@ -31,25 +24,25 @@ Un pacchetto installato dal canale beta riceve gli aggiornamenti beta; uno insta
 
 Ogni release ha un tag immutabile (`sr-<sistema>_tarocchi-<modulo>`), con i due ZIP, i manifest e `SHA256SUMS.txt`. Restano pubblicate le versioni stabili e l'ultima beta; le beta precedenti sono state rimosse il 10/12/2026.
 
-## Quickstart facoltativo · «Per la vita di un amico»
+## Quickstart facoltativo · «Per la vita di un amico (mondo pronto)»
 
-**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.1.3) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Chi gioca normalmente non ne ha bisogno e il sistema funziona uguale senza.
+**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.1.4) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Chi gioca normalmente non ne ha bisogno e il sistema funziona uguale senza.
 
-**Dipendenze.** Richiede il sistema Sine Requie (0.1.12 o successivo, consigliata la 0.1.16) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
+**Dipendenze.** Richiede il sistema Sine Requie (0.1.17 o successivo) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
 
 **Come installarlo.** Ha un proprio manifest, distinto da quello dei Tarocchi:
 
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
-| Pacchetto (0.1.3) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.1.3/sine-requie-quickstart-amico-0.1.3.zip` |
+| Pacchetto (0.1.4) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.1.4/sine-requie-quickstart-amico-0.1.4.zip` |
 
 In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manifest del Quickstart e premi *Install* (installa prima sistema e Tarocchi dai loro manifest, se non ci sono già).
 
 **Due modi di prepararlo.**
 
 1. **Attivando il modulo in un mondo Sine Requie nuovo** (anche con The Forge o senza usare il Setup): *Gestione moduli* → attiva il Quickstart. Il Cartomante attivo riceve la domanda «Preparare questo mondo per Per la vita di un amico?». Senza conferma non cambia nulla; la domanda non si ripete e il comando resta in *Impostazioni → Sine Requie Quickstart → Prepara il mondo*.
-2. **Dal Setup di Foundry**: *Game Worlds → Create World*, avventura «Per la vita di un amico», sistema Sine Requie. Al primo ingresso del Cartomante il mondo si completa da solo (una volta sola).
+2. **Dal Setup di Foundry**: *Game Worlds → Create World*, avventura «Per la vita di un amico (mondo pronto)», sistema Sine Requie. Al primo ingresso del Cartomante il mondo si completa da solo (una volta sola).
 
 **Mondo già usato.** In un mondo con contenuti o partite il Quickstart non propone nulla: il comando spiega perché e rimanda all’importazione ordinaria dal compendio «Avventure». Nessun documento esistente viene sovrascritto, nessuna scena attivata e nessun personaggio assegnato.
 
@@ -62,12 +55,12 @@ In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manife
 
 ## Quickstart facoltativo · «Un compito semplicissimo»
 
-Modulo **separato e facoltativo** (`sine-requie-quickstart-compito` 0.1.0) che prepara un mondo nuovo in ambientazione Soviet con l’avventura «Un compito semplicissimo»: quattro personaggi pregenerati, diari per giocatori e Cartomante e scene. Richiede il sistema 0.1.16 e il modulo Tarocchi.
+Modulo **separato e facoltativo** (`sine-requie-quickstart-compito` 0.1.1) che prepara un mondo nuovo in ambientazione Soviet con l’avventura «Un compito semplicissimo»: quattro personaggi pregenerati, diari per giocatori e Cartomante e scene. Richiede il sistema 0.1.16 e il modulo Tarocchi.
 
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
-| Pacchetto (0.1.0) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito-0.1.0/sine-requie-quickstart-compito-0.1.0.zip` |
+| Pacchetto (0.1.1) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito-0.1.1/sine-requie-quickstart-compito-0.1.1.zip` |
 
 Si installa e si prepara come il Quickstart precedente: dal Setup alla creazione del mondo, oppure attivando il modulo in un mondo Sine Requie nuovo. Se sono attivi entrambi i Quickstart, una sola domanda fa scegliere l’avventura. I personaggi non sono assegnati ai giocatori e nessuna scena viene attivata da sola.
 
@@ -83,7 +76,7 @@ Per giocare usa il canale **stabile**.
 
 Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il sistema (oppure «Update All»): aggiornando solo il sistema, Foundry non aggiorna da solo il modulo richiesto, che resterebbe a una versione inferiore a quella che il sistema richiede. Dopo una nuova pubblicazione l'aggiornamento può comparire con un paio di minuti di ritardo.
 
-Se hai installato uno o entrambi i Quickstart, controlla anche gli aggiornamenti di ciascun modulo.
+**Aggiornamento dalla 0.1.3.** Fai un backup e premi *Update* sul sistema: si passa direttamente alla 0.1.5, la 0.1.4 non è stata pubblicata da sola. Tarocchi resta alla 0.1.0.
 
 **Dal canale beta alla stabile:** l'aggiornamento automatico non cambia canale. Con un backup fatto, ripeti l'installazione qui sopra con gli URL stabili, sopra la versione già presente.
 
