@@ -2,7 +2,18 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Versione stabile 0.1.17** · Foundry VTT 14 (minimo 14.366). Sistema 0.1.17 e Tarocchi 0.1.2 invariato: semplificazione del gioco al tavolo (colpo risolto in chat, Galleria PG, Ferite riorganizzate, temi coerenti, nessun doppio invio). Quickstart «Per la vita di un amico» 0.1.4 e «Un compito semplicissimo» 0.1.1, facoltativi.
+> **Versione stabile 0.2.0** · Foundry VTT 14 (minimo 14.366). Sistema 0.2.0 e Tarocchi 0.1.2 invariato: proposta dell’ambientazione all’importazione, profili privati, simbolo di morte automatico e correzioni dal collaudo. Quattro Quickstart facoltativi, uno per avventura.
+
+## Manifest pronti da incollare (anche su The Forge)
+
+| Pacchetto | Versione | Manifest |
+|---|---|---|
+| Sistema Sine Requie | 0.2.0 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` |
+| Tarocchi | 0.1.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json` |
+| Per la vita di un amico | 0.1.5 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
+| Un compito semplicissimo | 0.1.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
+| Una famiglia tranquilla | 0.0.1 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia/quickstart-famiglia.json` |
+| Il fantasma della strega | 0.1.0 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega/quickstart-strega.json` |
 
 ## Pacchetti
 
@@ -26,16 +37,16 @@ Ogni release ha un tag immutabile (`sr-<sistema>_tarocchi-<modulo>`), con i due 
 
 ## Quickstart facoltativo · «Per la vita di un amico (mondo pronto)»
 
-**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.1.4) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Chi gioca normalmente non ne ha bisogno e il sistema funziona uguale senza.
+**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.1.5) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Chi gioca normalmente non ne ha bisogno e il sistema funziona uguale senza.
 
-**Dipendenze.** Richiede il sistema Sine Requie (0.1.17 o successivo) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
+**Dipendenze.** Richiede il sistema Sine Requie (0.2.0 o successivo) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
 
 **Come installarlo.** Ha un proprio manifest, distinto da quello dei Tarocchi:
 
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
-| Pacchetto (0.1.4) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.1.4/sine-requie-quickstart-amico-0.1.4.zip` |
+| Pacchetto (0.1.5) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.1.5/sine-requie-quickstart-amico-0.1.5.zip` |
 
 In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manifest del Quickstart e premi *Install* (installa prima sistema e Tarocchi dai loro manifest, se non ci sono già).
 
@@ -43,6 +54,8 @@ In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manife
 
 1. **Attivando il modulo in un mondo Sine Requie nuovo** (anche con The Forge o senza usare il Setup): *Gestione moduli* → attiva il Quickstart. Il Cartomante attivo riceve la domanda «Preparare questo mondo per Per la vita di un amico?». Senza conferma non cambia nulla; la domanda non si ripete e il comando resta in *Impostazioni → Sine Requie Quickstart → Prepara il mondo*.
 2. **Dal Setup di Foundry**: *Game Worlds → Create World*, avventura «Per la vita di un amico (mondo pronto)», sistema Sine Requie. Al primo ingresso del Cartomante il mondo si completa da solo (una volta sola).
+
+**Ambientazione.** La preparazione e l’importazione propongono quella dell’avventura con la casella già spuntata; senza spunta resta quella del mondo.
 
 **Mondo già usato.** In un mondo con contenuti o partite il Quickstart non propone nulla: il comando spiega perché e rimanda all’importazione ordinaria dal compendio «Avventure». Nessun documento esistente viene sovrascritto, nessuna scena attivata e nessun personaggio assegnato.
 
@@ -55,14 +68,36 @@ In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manife
 
 ## Quickstart facoltativo · «Un compito semplicissimo»
 
-Modulo **separato e facoltativo** (`sine-requie-quickstart-compito` 0.1.1) che prepara un mondo nuovo in ambientazione Soviet con l’avventura «Un compito semplicissimo»: quattro personaggi pregenerati, diari per giocatori e Cartomante e scene. Richiede il sistema 0.1.16 e il modulo Tarocchi.
+Modulo **separato e facoltativo** (`sine-requie-quickstart-compito` 0.1.2) che prepara un mondo nuovo in ambientazione Soviet con l’avventura «Un compito semplicissimo»: quattro personaggi pregenerati, diari per giocatori e Cartomante e scene. Richiede il sistema 0.2.0 e il modulo Tarocchi.
 
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
-| Pacchetto (0.1.1) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito-0.1.1/sine-requie-quickstart-compito-0.1.1.zip` |
+| Pacchetto (0.1.2) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito-0.1.2/sine-requie-quickstart-compito-0.1.2.zip` |
 
 Si installa e si prepara come il Quickstart precedente: dal Setup alla creazione del mondo, oppure attivando il modulo in un mondo Sine Requie nuovo. Se sono attivi entrambi i Quickstart, una sola domanda fa scegliere l’avventura. I personaggi non sono assegnati ai giocatori e nessuna scena viene attivata da sola.
+
+## Quickstart facoltativo · «Una famiglia tranquilla»
+
+Modulo **separato e facoltativo** (`sine-requie-quickstart-famiglia` 0.0.1). IV Reich, 1957: a Vier i Mueller coltivano la terra. Personaggi, diari, carta di Vier e cortile dei Mueller. Prima distribuzione. Richiede il sistema 0.2.0 e il modulo Tarocchi.
+
+| Elemento | URL |
+|---|---|
+| Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia/quickstart-famiglia.json` |
+| Pacchetto (0.0.1) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia-0.0.1/sine-requie-quickstart-famiglia-0.0.1.zip` |
+
+Si installa e si prepara come i Quickstart precedenti.
+
+## Quickstart facoltativo · «Il fantasma della strega»
+
+Modulo **separato e facoltativo** (`sine-requie-quickstart-strega` 0.1.0). Sanctum Imperium, marzo 1957: quattro personaggi, regia completa, undici luoghi, quattro scene e documenti da consegnare. Prima distribuzione. Richiede il sistema 0.2.0 e il modulo Tarocchi.
+
+| Elemento | URL |
+|---|---|
+| Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega/quickstart-strega.json` |
+| Pacchetto (0.1.0) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega-0.1.0/sine-requie-quickstart-strega-0.1.0.zip` |
+
+Si installa e si prepara come i Quickstart precedenti.
 
 ## Installazione
 
@@ -81,6 +116,8 @@ Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il si
 **Dal canale beta alla stabile:** l'aggiornamento automatico non cambia canale. Con un backup fatto, ripeti l'installazione qui sopra con gli URL stabili, sopra la versione già presente.
 
 ## Ripristino di una versione precedente
+
+Per tornare dalla 0.2.0 alla 0.1.17 usa la release `sr-0.1.17_tarocchi-0.1.2` e ripristina il backup del mondo fatto prima dell’aggiornamento. I Quickstart 0.1.5 e 0.1.2 richiedono la 0.2.0: con la 0.1.17 servono le versioni 0.1.4 e 0.1.1.
 
 Per tornare a una versione stabile precedente (o all'ultima beta) scarica lo ZIP dalla sua release versionata, verifica l'impronta con `SHA256SUMS.txt` e installalo manualmente al posto della versione attuale (prima il modulo, poi il sistema), con Foundry chiuso e un backup dei dati.
 
