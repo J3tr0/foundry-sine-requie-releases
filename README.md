@@ -2,13 +2,13 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Versione stabile 0.2.0** · Foundry VTT 14 (minimo 14.366). Sistema 0.2.0 e Tarocchi 0.1.2 invariato: proposta dell’ambientazione all’importazione, profili privati, simbolo di morte automatico e correzioni dal collaudo. Quattro Quickstart facoltativi, uno per avventura.
+> **Versione stabile 0.2.1** · Foundry VTT 14 (minimo 14.366). Sistema 0.2.1 e Tarocchi 0.1.2 invariato: finestre e card in chat più uniformi, testo più chiaro per la pesca revocata, creazione del personaggio più leggera. Quattro Quickstart facoltativi, uno per avventura.
 
 ## Manifest pronti da incollare (anche su The Forge)
 
 | Pacchetto | Versione | Manifest |
 |---|---|---|
-| Sistema Sine Requie | 0.2.0 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` |
+| Sistema Sine Requie | 0.2.1 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` |
 | Tarocchi | 0.1.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json` |
 | Per la vita di un amico | 0.1.7 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
 | Un compito semplicissimo | 0.1.3 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
@@ -116,6 +116,8 @@ Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il si
 **Dal canale beta alla stabile:** l'aggiornamento automatico non cambia canale. Con un backup fatto, ripeti l'installazione qui sopra con gli URL stabili, sopra la versione già presente.
 
 ## Ripristino di una versione precedente
+
+Per tornare dalla 0.2.1 alla 0.2.0 usa la release `sr-0.2.0_tarocchi-0.1.2` e ripristina il backup del mondo fatto prima dell’aggiornamento. I Quickstart attuali restano validi.
 
 Per tornare dalla 0.2.0 alla 0.1.17 usa la release `sr-0.1.17_tarocchi-0.1.2` e ripristina il backup del mondo fatto prima dell’aggiornamento. I Quickstart 0.1.5 e 0.1.2 richiedono la 0.2.0: con la 0.1.17 servono le versioni 0.1.4 e 0.1.1.
 
