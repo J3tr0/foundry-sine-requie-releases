@@ -12,8 +12,8 @@ Questo repository contiene **solo i pacchetti installabili** del sistema e del m
 | Tarocchi | 0.1.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json` |
 | Per la vita di un amico | 0.1.5 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
 | Un compito semplicissimo | 0.1.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
-| Una famiglia tranquilla | 0.0.1 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia/quickstart-famiglia.json` |
-| Il fantasma della strega | 0.1.0 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega/quickstart-strega.json` |
+| Una famiglia tranquilla | 0.0.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia/quickstart-famiglia.json` |
+| Il fantasma della strega | 0.1.1 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega/quickstart-strega.json` |
 
 ## Pacchetti
 
@@ -79,23 +79,23 @@ Si installa e si prepara come il Quickstart precedente: dal Setup alla creazione
 
 ## Quickstart facoltativo · «Una famiglia tranquilla»
 
-Modulo **separato e facoltativo** (`sine-requie-quickstart-famiglia` 0.0.1). IV Reich, 1957: a Vier i Mueller coltivano la terra. Personaggi, diari, carta di Vier e cortile dei Mueller. Prima distribuzione. Richiede il sistema 0.2.0 e il modulo Tarocchi.
+Modulo **separato e facoltativo** (`sine-requie-quickstart-famiglia` 0.0.2). IV Reich, 1957: a Vier i Mueller coltivano la terra. Personaggi, diari, carta di Vier e cortile dei Mueller. Prima distribuzione. Richiede il sistema 0.2.0 e il modulo Tarocchi.
 
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia/quickstart-famiglia.json` |
-| Pacchetto (0.0.1) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia-0.0.1/sine-requie-quickstart-famiglia-0.0.1.zip` |
+| Pacchetto (0.0.2) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia-0.0.2/sine-requie-quickstart-famiglia-0.0.2.zip` |
 
 Si installa e si prepara come i Quickstart precedenti.
 
 ## Quickstart facoltativo · «Il fantasma della strega»
 
-Modulo **separato e facoltativo** (`sine-requie-quickstart-strega` 0.1.0). Sanctum Imperium, marzo 1957: quattro personaggi, regia completa, undici luoghi, quattro scene e documenti da consegnare. Prima distribuzione. Richiede il sistema 0.2.0 e il modulo Tarocchi.
+Modulo **separato e facoltativo** (`sine-requie-quickstart-strega` 0.1.1). Sanctum Imperium, marzo 1957: quattro personaggi, regia completa, undici luoghi, quattro scene e documenti da consegnare. Prima distribuzione. Richiede il sistema 0.2.0 e il modulo Tarocchi.
 
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega/quickstart-strega.json` |
-| Pacchetto (0.1.0) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega-0.1.0/sine-requie-quickstart-strega-0.1.0.zip` |
+| Pacchetto (0.1.1) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega-0.1.1/sine-requie-quickstart-strega-0.1.1.zip` |
 
 Si installa e si prepara come i Quickstart precedenti.
 
