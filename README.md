@@ -2,13 +2,13 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Versione stabile 0.2.2** · Foundry VTT 14 (minimo 14.366). Sistema 0.2.2 e Tarocchi 0.1.3: le prove dalla scheda contano da sole il malus di ferite, malattia e fatica, il mazzo segue l'ambientazione del mondo, nuove scene e immagini nelle avventure. Ogni pacchetto ha ora la sua release con le sue novità.
+> **Versione stabile 0.2.3** · Foundry VTT 14 (minimo 14.366). Sistema 0.2.3 e Tarocchi 0.1.3 invariato: il giocatore segna le ferite dalla scheda, con la Vitalità proposta; un numero sbagliato non chiude più la finestra. Ogni pacchetto ha la sua release con le sue novità.
 
 ## Manifest pronti da incollare (anche su The Forge)
 
 | Pacchetto | Versione | Manifest |
 |---|---|---|
-| Sistema Sine Requie | 0.2.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` |
+| Sistema Sine Requie | 0.2.3 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` |
 | Tarocchi | 0.1.3 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json` |
 | Per la vita di un amico | 0.1.8 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
 | Un compito semplicissimo | 0.1.4 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
@@ -116,6 +116,8 @@ Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il si
 **Dal canale beta alla stabile:** l'aggiornamento automatico non cambia canale. Con un backup fatto, ripeti l'installazione qui sopra con gli URL stabili, sopra la versione già presente.
 
 ## Ripristino di una versione precedente
+
+Per tornare dalla 0.2.3 alla 0.2.2 usa la release `sistema-0.2.2` e ripristina il backup del mondo fatto prima dell’aggiornamento.
 
 Per tornare dalla 0.2.2 alla 0.2.1 usa la release `sr-0.2.1_tarocchi-0.1.2` e ripristina il backup del mondo fatto prima dell’aggiornamento.
 
