@@ -2,15 +2,15 @@
 
 Questo repository contiene **solo i pacchetti installabili** del sistema e del modulo dei tarocchi per Foundry VTT 14. I sorgenti sono in un repository privato.
 
-> **Versione stabile 0.2.6** · Foundry VTT 14 (minimo 14.366). Sistema 0.2.6 e Tarocchi 0.1.3 invariato: «Per la vita di un amico» e «Un compito semplicissimo» stanno interamente nel loro modulo, da installare per giocarle. Ogni pacchetto ha la sua release con le sue novità.
+> **Versione stabile 0.2.7** · Foundry VTT 14 (minimo 14.366). Sistema 0.2.7 e Tarocchi 0.1.3 invariato: «Per la vita di un amico» e «Un compito semplicissimo» stanno interamente nel loro modulo, da installare per giocarle. Ogni pacchetto ha la sua release con le sue novità.
 
 ## Manifest pronti da incollare (anche su The Forge)
 
 | Pacchetto | Versione | Manifest |
 |---|---|---|
-| Sistema Sine Requie | 0.2.6 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` |
+| Sistema Sine Requie | 0.2.7 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/system.json` |
 | Tarocchi | 0.1.3 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/latest/download/module.json` |
-| Per la vita di un amico | 0.2.2 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
+| Per la vita di un amico | 0.2.3 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
 | Un compito semplicissimo | 0.2.1 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-compito/quickstart-compito.json` |
 | Una famiglia tranquilla | 0.1.1 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-famiglia/quickstart-famiglia.json` |
 | Il fantasma della strega | 0.1.5 | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-strega/quickstart-strega.json` |
@@ -37,7 +37,7 @@ Dalla 0.2.2 ogni pacchetto ha la sua release (`sistema-<versione>`, `tarocchi-<v
 
 ## Quickstart facoltativo · «Per la vita di un amico (mondo pronto)»
 
-**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.2.2) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Serve per giocare questa avventura, che sta tutta nel modulo; il sistema funziona uguale senza.
+**A che cosa serve.** È un modulo **separato e facoltativo** (`sine-requie-quickstart-amico` 0.2.3) che prepara un mondo nuovo per giocare: ambientazione Terre Perdute, l’avventura introduttiva «Per la vita di un amico» (12 personaggi e PNG, 12 oggetti, 4 scene), i diari per giocatori e Cartomante e un Benvenuto narrativo. Serve per giocare questa avventura, che sta tutta nel modulo; il sistema funziona uguale senza.
 
 **Dipendenze.** Richiede il sistema Sine Requie (0.2.0 o successivo) e il modulo Tarocchi (0.1.1 o successivo): se i Tarocchi mancano, il Setup propone di installarli da solo («Install Dependency Automatically»).
 
@@ -46,7 +46,7 @@ Dalla 0.2.2 ogni pacchetto ha la sua release (`sistema-<versione>`, `tarocchi-<v
 | Elemento | URL |
 |---|---|
 | Manifest | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico/quickstart-amico.json` |
-| Pacchetto (0.2.2) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.2.2/sine-requie-quickstart-amico-0.2.2.zip` |
+| Pacchetto (0.2.3) | `https://github.com/J3tr0/foundry-sine-requie-releases/releases/download/quickstart-amico-0.2.3/sine-requie-quickstart-amico-0.2.3.zip` |
 
 In Foundry VTT 14: *Add-on Modules → Install Module*, incolla l'URL del manifest del Quickstart e premi *Install* (installa prima sistema e Tarocchi dai loro manifest, se non ci sono già).
 
@@ -116,6 +116,8 @@ Aggiorna **sempre entrambi** i pacchetti, prima il modulo *Tarocchi* e poi il si
 **Dal canale beta alla stabile:** l'aggiornamento automatico non cambia canale. Con un backup fatto, ripeti l'installazione qui sopra con gli URL stabili, sopra la versione già presente.
 
 ## Ripristino di una versione precedente
+
+Per tornare dalla 0.2.7 alla 0.2.6 usa la release `sistema-0.2.6` e ripristina il backup del mondo fatto prima dell’aggiornamento.
 
 Per tornare dalla 0.2.6 alla 0.2.5 usa la release `sistema-0.2.5` e ripristina il backup del mondo fatto prima dell’aggiornamento.
 
